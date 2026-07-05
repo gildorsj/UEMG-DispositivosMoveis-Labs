@@ -1,0 +1,10 @@
+{"_e":"root:init","_t":1783222754404,"format":"v0-jsonl","version":"57.0.4"}
+{"_e":"env:mode","_t":1783222754406,"nodeEnv":"development","babelEnv":"development","mode":"development"}
+{"_e":"env:load","_t":1783222754409,"mode":"development","files":[],"env":{}}
+{"_e":"devserver:start","_t":1783222754762,"mode":"development","web":true,"baseUrl":"","asyncRoutes":false,"routerRoot":"../..\\..\\app","serverComponents":false,"serverActions":false,"serverRendering":false,"apiRoutes":false,"exporting":false}
+{"_e":"metro:config","_t":1783222755365,"serverRoot":"../..\\..","projectRoot":"../..\\..","exporting":false,"flags":{"autolinkingModuleResolution":false,"serverActions":false,"serverComponents":false,"reactCompiler":false,"optimizeGraph":false,"treeshaking":false,"logbox":false}}
+{"_e":"metro:instantiate","_t":1783222760959,"atlas":false,"workers":12,"host":"::","port":8081}
+{"_e":"metro:bundling:started","_t":1783222768207,"id":"2","platform":"android","environment":null,"entry":"index.js"}
+{"_e":"metro:bundling:progress","_t":1783222768208,"id":"2","progress":0,"total":1,"current":0}
+{"_e":"metro:bundling:done","_t":1783222770205,"id":"2","total":1,"ms":1997.2945}
+{"_e":"metro:client_log","_t":1783222771236,"level":"warn","data":["SafeAreaView has been deprecated and will be removed in a future release. Please use 'react-native-safe-area-context' instead. See https://github.com/AppAndFlow/react-native-safe-area-context"]}
